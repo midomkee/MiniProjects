@@ -1,7 +1,7 @@
 # MiniProjects
 
 Ten small programs from my C++, C and Python courses, grouped by language.
-Each folder holds the original source and project files for one program.
+Each folder holds one program's source and project files.
 
 ## C++ (7)
 
@@ -22,9 +22,3 @@ Each folder holds the original source and project files for one program.
 
 * [`AdventureGame`](Python/AdventureGame/) - Text adventure in Python: name entry, two story branches (abandoned palace, scary forest), random items, score, win/lose endings and replay.
 
-## Notes
-
-* Every source file is the original file, unchanged.
-* The course helper headers (`Inputs.h`, `Operations.h`, `Outputs.h`) are included by ClientRecordsAdmin, ATMSystem
-  and BankSystem. A copy of each header a project includes sits next to that project's source.
-* `clsDate.h`, `clsString.h` and `clsPeriod.h` are libraries provided by the course, not written by me.
