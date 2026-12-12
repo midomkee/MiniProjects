@@ -1,0 +1,9 @@
+# depslib dependency file v1.0
+1762288123 source:d:\day09\employee\main.c
+	<stdio.h>
+	<stdlib.h>
+
+1762356157 source:d:\c programing\day09\employee\main.c
+	<stdio.h>
+	<stdlib.h>
+

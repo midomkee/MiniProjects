@@ -1,0 +1,12 @@
+# Visual Studio build output
+.vs/
+Debug/
+Release/
+x64/
+obj/
+bin/
+*.user
+*.ipch
+*.pdb
+*.exe
+*.ilk
